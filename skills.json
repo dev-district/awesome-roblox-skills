@@ -2,7 +2,7 @@
   {
     "name": "Mankey/hand-drawn-game-ui",
     "url": "https://github.com/Mankey/hand-drawn-game-ui",
-    "desc": "Hand-drawn game UI skill for AI agents — ink-style HUDs, shops and screens, ported to Roblox as real GuiObjects with InkUi.luau.",
+    "desc": "Hand-drawn game UI skill for AI agents: ink-style HUDs, shops and screens, ported to Roblox as real GuiObjects with InkUi.luau.",
     "stars": 0,
     "lang": "",
     "created": "2026-12-22",
@@ -57,7 +57,7 @@
   {
     "name": "SaifMHAlrefay/blender-game-assets",
     "url": "https://github.com/SaifMHAlrefay/blender-game-assets",
-    "desc": "Claude Agent Skill: game-ready Blender assets for Roblox, Unreal Engine 5 and web \u2014 topology, UVs, baking, PBR, AI-mesh clean-up, export settings",
+    "desc": "Claude Agent Skill: game-ready Blender assets for Roblox, Unreal Engine 5 and web: topology, UVs, baking, PBR, AI-mesh clean-up, export settings",
     "stars": 0,
     "lang": "",
     "created": "2026-12-16",
@@ -387,7 +387,7 @@
   {
     "name": "xyu3032-commits/roblox-ai-skills",
     "url": "https://github.com/xyu3032-commits/roblox-ai-skills",
-    "desc": "560 categorized AI skills for Roblox game development \u2014 Luau, Studio, Blender, gameplay, monetization, growth. For Claude, ChatGPT, Codex, Gemini and other AI assistants.",
+    "desc": "560 categorized AI skills for Roblox game development: Luau, Studio, Blender, gameplay, monetization, growth. For Claude, ChatGPT, Codex, Gemini and other AI assistants.",
     "stars": 0,
     "lang": "Python",
     "created": "2026-12-13",
@@ -1109,5 +1109,16 @@
     "topics": "",
     "author": "dev-district",
     "category": "Studio & Luau"
+  },
+  {
+    "name": "TBHJAV/roblox-ui-studio",
+    "url": "https://github.com/TBHJAV/roblox-ui-studio",
+    "desc": "A Codex skill for animated Roblox HUDs. Includes Luau source, themed icons, click sounds, music and Studio previews.",
+    "stars": 0,
+    "lang": "Luau",
+    "created": "2026-12-23",
+    "topics": "",
+    "author": "TBHJAV",
+    "category": "UI"
   }
 ]
