@@ -10,6 +10,8 @@
 
 Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox creators. Join the community: [discord.gg/vb6ccYmbEn](https://discord.gg/vb6ccYmbEn)
 
+**Browse and search all Roblox skills:** [devdistrict.xyz/skills](https://devdistrict.xyz/skills) — the live directory, updated daily with every author credited.
+
 **101 skills listed** · Updated 2026-12-22 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 > **Built a Roblox skill? Get it listed.** Submit it in the [Dev District Discord](https://discord.gg/vb6ccYmbEn). Approved skills get added with full credit to you, plus early access to new tools and private Pro skills that never hit GitHub.
