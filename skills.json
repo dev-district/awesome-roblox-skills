@@ -1120,5 +1120,60 @@
     "topics": "",
     "author": "TBHJAV",
     "category": "UI"
+  },
+  {
+    "name": "voidzz696/Roblox-Apex",
+    "url": "https://github.com/voidzz696/Roblox-Apex",
+    "desc": "Production-grade Roblox art direction, game design, and Luau engineering for Claude: the roblox-apex skill (45 specialist agents, 37 references, 19 Luau modules, 8 runtime specs) plus the APEX Prompt v5 (Master Edition).",
+    "stars": 0,
+    "lang": "Luau",
+    "created": "2026-12-24",
+    "topics": "",
+    "author": "voidzz696",
+    "category": "All-in-One Bundles"
+  },
+  {
+    "name": "JLKunakorn/roblox-glow-vfx",
+    "url": "https://github.com/JLKunakorn/roblox-glow-vfx",
+    "desc": "Claude Code skill: ask, preview and approve glowing Roblox VFX",
+    "stars": 1,
+    "lang": "Python",
+    "created": "2026-12-23",
+    "topics": "",
+    "author": "JLKunakorn",
+    "category": "VFX"
+  },
+  {
+    "name": "JLKunakorn/roblox-r15-animator",
+    "url": "https://github.com/JLKunakorn/roblox-r15-animator",
+    "desc": "Claude Code skill: ask, preview and approve Roblox R15 animations made with Blender",
+    "stars": 1,
+    "lang": "Python",
+    "created": "2026-12-23",
+    "topics": "",
+    "author": "JLKunakorn",
+    "category": "Blender & 3D Assets"
+  },
+  {
+    "name": "TwitchFizzyyyz/roblox-vfx-skill",
+    "url": "https://github.com/TwitchFizzyyyz/roblox-vfx-skill",
+    "desc": "High Quality CLEAN VFX Repo.",
+    "stars": 0,
+    "lang": "Luau",
+    "created": "2026-12-23",
+    "topics": "",
+    "author": "TwitchFizzyyyz",
+    "category": "VFX"
+  },
+  {
+    "name": "YagyaSharma01/roblox-aaa-starter",
+    "url": "https://github.com/YagyaSharma01/roblox-aaa-starter",
+    "desc": "AAA Roblox starter with 13 Warzone/Delta Force skills, Rojo project, and Luau modules",
+    "stars": 0,
+    "lang": "Luau",
+    "created": "2026-12-24",
+    "topics": "",
+    "author": "YagyaSharma01",
+    "category": "All-in-One Bundles"
   }
 ]

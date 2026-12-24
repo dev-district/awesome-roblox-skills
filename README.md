@@ -12,16 +12,16 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 **Browse and search all Roblox skills:** [devdistrict.xyz/skills](https://devdistrict.xyz/skills): the live directory, updated daily with every author credited.
 
-**102 skills listed** · Updated 2026-12-23 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**107 skills listed** · Updated 2026-12-24 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 > **Built a Roblox skill? Get it listed.** Submit it in the [Dev District Discord](https://discord.gg/vb6ccYmbEn). Approved skills get added with full credit to you, plus early access to new tools and private Pro skills that never hit GitHub.
 
 ## Contents
 
-- [All-in-One Bundles](#all-in-one-bundles) (31)
+- [All-in-One Bundles](#all-in-one-bundles) (33)
 - [UI](#ui) (10)
-- [VFX](#vfx) (4)
-- [Blender & 3D Assets](#blender-3d-assets) (10)
+- [VFX](#vfx) (6)
+- [Blender & 3D Assets](#blender-3d-assets) (11)
 - [Animation](#animation) (5)
 - [Audio & Sound](#audio-sound) (1)
 - [Performance & Optimization](#performance-optimization) (1)
@@ -63,8 +63,10 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [roblox-gfx-skill](https://github.com/Temicide/roblox-gfx-skill) by [@Temicide](https://github.com/Temicide): Agent skill: Roblox avatar GFX renders in Blender - cheat-to-camera posing, six looks (matte, cartoony, shiny, semi-realistic, realistic, toon). npx skills add Temicide/roblox-gfx-skill
 - [roblox-skills](https://github.com/ThyZ0/roblox-skills) by [@ThyZ0](https://github.com/ThyZ0): Skill d'agent pour concevoir des jeux Roblox
 - [RoMaker](https://github.com/V02Pit124/RoMaker) by [@V02Pit124](https://github.com/V02Pit124): Make Roblox games with Claude: a desktop app with skills, a knowledge vault, models, VFX, animations and UI kits.
+- [Roblox-Apex](https://github.com/voidzz696/Roblox-Apex) by [@voidzz696](https://github.com/voidzz696): Production-grade Roblox art direction, game design, and Luau engineering for Claude: the roblox-apex skill (45 specialist agents, 37 references, 19 Luau modules, 8 runtime specs) plus the APEX Prompt v5 (Master Edition).
 - [Roblox-luau-studio-level-skillset](https://github.com/Winterthechosen/Roblox-luau-studio-level-skillset) by [@Winterthechosen](https://github.com/Winterthechosen): this is a skillset for Roblox luau scripts. not only does it teach the AI the basics of luau, it teaches it how to make the game like real professional human developers (the output still depends on what model you are using)
 - [Roblox-pro-lua-skillset-for-senior-programmer-level-skill](https://github.com/Winterthechosen/Roblox-pro-lua-skillset-for-senior-programmer-level-skill) by [@Winterthechosen](https://github.com/Winterthechosen): One of the best luau skillset's you can possibly find. it has a full guide and not only does it teach the AI the basics of what to do, it teaches it how to make studio level VFX and Sfx (the output still depends on the model you use)
+- [roblox-aaa-starter](https://github.com/YagyaSharma01/roblox-aaa-starter) by [@YagyaSharma01](https://github.com/YagyaSharma01): AAA Roblox starter with 13 Warzone/Delta Force skills, Rojo project, and Luau modules
 - [roblox-workflow-skills](https://github.com/zawarudoovaheaven/roblox-workflow-skills) by [@zawarudoovaheaven](https://github.com/zawarudoovaheaven): Claude Code skill bundle for Roblox game dev: disk-first Luau, agent swarm with one Opus reviewer, AI playtests, scored reviews, VFX, Blender, UI and progression guides.
 
 ## UI
@@ -83,13 +85,16 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 ## VFX
 
 - [roblox-vfx-skills-grokED](https://github.com/aqui6615-oss/roblox-vfx-skills-grokED) by [@aqui6615-oss](https://github.com/aqui6615-oss) ★1: Agent skill for creating one Roblox VFX ability at a time. Install it from the v1 release.
+- [roblox-glow-vfx](https://github.com/JLKunakorn/roblox-glow-vfx) by [@JLKunakorn](https://github.com/JLKunakorn) ★1: Claude Code skill: ask, preview and approve glowing Roblox VFX
 - [roblox-anime-studio](https://github.com/xsply00/roblox-anime-studio) by [@xsply00](https://github.com/xsply00) ★1: Claude Code marketplace with 14 Roblox skills for anime sword combat, R6 animation, VFX, worldbuilding and playtesting.
 - [luau-movement-combat-skills](https://github.com/ax3l0817/luau-movement-combat-skills) by [@ax3l0817](https://github.com/ax3l0817): MIT-licensed Agent Skills for ChatGPT, OpenAI Codex, and coding agents covering Roblox Luau movement/combat script audits (server validation, interrupts, cleanup) plus Blender-to-Studio workflows for beveled multi-part 3D models, three-phase anime-fight animations, parkour motion, and layered anime VFX.
 - [voxel-skills](https://github.com/Likecheese67/voxel-skills) by [@Likecheese67](https://github.com/Likecheese67): Claude Code skills for voxel creatures, weapons and objects for Roblox, with animations, VFX and SFX
+- [roblox-vfx-skill](https://github.com/TwitchFizzyyyz/roblox-vfx-skill) by [@TwitchFizzyyyz](https://github.com/TwitchFizzyyyz): High Quality CLEAN VFX Repo.
 
 ## Blender & 3D Assets
 
 - [brancusi](https://github.com/6xvl/brancusi) by [@6xvl](https://github.com/6xvl) ★1: Skill for AI agents: clean 3D models in Blender for Roblox, Unity, Unreal, Godot and the web. One smooth mesh per thing, checked before you see it.
+- [roblox-r15-animator](https://github.com/JLKunakorn/roblox-r15-animator) by [@JLKunakorn](https://github.com/JLKunakorn) ★1: Claude Code skill: ask, preview and approve Roblox R15 animations made with Blender
 - [roblox-texture-gatherer](https://github.com/drilind1/roblox-texture-gatherer) by [@drilind1](https://github.com/drilind1): Claude Code skill: free CC0 textures from Poly Haven and ambientCG into Roblox Studio as MaterialVariants
 - [roblox-blender-devos](https://github.com/elina-rao/roblox-blender-devos) by [@elina-rao](https://github.com/elina-rao): Roblox x Blender Development OS: skills, standards, pipeline, template
 - [Roblox-Claude-Code-Kitbash-Method](https://github.com/IrisSwasgasher/Roblox-Claude-Code-Kitbash-Method) by [@IrisSwasgasher](https://github.com/IrisSwasgasher): 🧩 Stop getting boxy "box + cylinder" models from AI. A Claude Code skill that builds Roblox models matching your concept: a reusable parts kit, proportions before detail, one model at a time, and side-by-side checks against your reference. For turrets, weapons, vehicles, machines and props. Works with Roblox Studio or Blender.
