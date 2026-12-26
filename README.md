@@ -12,14 +12,14 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 **Browse and search all Roblox skills:** [devdistrict.xyz/skills](https://devdistrict.xyz/skills): the live directory, updated daily with every author credited.
 
-**107 skills listed** · Updated 2026-12-24 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**106 skills listed** · Updated 2026-12-25 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 > **Built a Roblox skill? Get it listed.** Submit it in the [Dev District Discord](https://discord.gg/vb6ccYmbEn). Approved skills get added with full credit to you, plus early access to new tools and private Pro skills that never hit GitHub.
 
 ## Contents
 
 - [All-in-One Bundles](#all-in-one-bundles) (33)
-- [UI](#ui) (10)
+- [UI](#ui) (9)
 - [VFX](#vfx) (6)
 - [Blender & 3D Assets](#blender-3d-assets) (11)
 - [Animation](#animation) (5)
@@ -73,7 +73,6 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 - [roblox-game-maker-v1](https://github.com/akatsukichicken685-cell/roblox-game-maker-v1) by [@akatsukichicken685-cell](https://github.com/akatsukichicken685-cell): Roblox game maker skill for Claude, from idea to launch. Pipeline + studify + UI + VFX in one.
 - [alterio-roblox-kit](https://github.com/AlterioProductions/alterio-roblox-kit) by [@AlterioProductions](https://github.com/AlterioProductions): Prompts, checklists, a phone UI checker and Claude Code skills for making Roblox games with AI. Source-available: free to use in your games, no sharing or selling the files.
-- [skill-roblox-improveyourux-ui](https://github.com/by-ascosn/skill-roblox-improveyourux-ui) by [@by-ascosn](https://github.com/by-ascosn): improve your UX/UI
 - [clermont-roblox-ui](https://github.com/ClermontPixelCo/clermont-roblox-ui) by [@ClermontPixelCo](https://github.com/ClermontPixelCo): Free AI-agent skill for building Roblox UI with Clermont Pixel Co. LITE assets (Cursor, Claude Code, Codex, etc.)
 - [izmarit-ultimate-ui](https://github.com/izmaritkaan/izmarit-ultimate-ui) by [@izmaritkaan](https://github.com/izmaritkaan): A Roblox UI skill for coding agents. Build menus, skin shops and combat HUDs with editable Luau, reference tools and two playable Studio demos.
 - [hand-drawn-game-ui](https://github.com/Mankey/hand-drawn-game-ui) by [@Mankey](https://github.com/Mankey): Hand-drawn game UI skill for AI agents: ink-style HUDs, shops and screens, ported to Roblox as real GuiObjects with InkUi.luau.
